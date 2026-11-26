@@ -1,0 +1,46 @@
+name: Daily contribution snake
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+permissions:
+  contents: read
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Generate light and dark contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23A84565&color_dots=%23EDE8EC,%23EACCD5,%23DCA8B9,%23BD708E,%238D3858
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23E8AFCA&color_dots=%2316181F,%2330232F,%23553348,%23935B7D,%23E8AFCA
+      - name: Validate SVG output as strict XML
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          files = list(Path('dist').glob('*.svg'))
+          assert len(files) == 2, 'Expected both contribution themes'
+          for path in files:
+              ET.parse(path)
+              print(f'XML OK: {path}')
+          PY
+      - name: Publish snake SVGs to output branch
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: dist
+          keep_files: false
+          commit_message: 'Update contribution snake'

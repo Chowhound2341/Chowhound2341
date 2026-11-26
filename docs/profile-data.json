@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-11-26",
+  "account": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/211599934?v=4",
+    "bio": null,
+    "blog": "",
+    "followers": 4,
+    "following": 4,
+    "html_url": "https://github.com/Chowhound2341",
+    "login": "Chowhound2341",
+    "name": "Wei Siqi",
+    "public_repos": 2
+  },
+  "repositories": [
+    {
+      "name": "mailfree",
+      "full_name": "Chowhound2341/mailfree",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "fork": false,
+      "homepage": null,
+      "html_url": "https://github.com/Chowhound2341/mailfree",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "main",
+      "release_count": 0
+    },
+    {
+      "name": "grok2api",
+      "full_name": "Chowhound2341/grok2api",
+      "description": "Grok2API (Cloudflare Workers) one-click deploy with auto D1+KV provisioning",
+      "language": "Python",
+      "stargazers_count": 0,
+      "fork": true,
+      "homepage": null,
+      "html_url": "https://github.com/Chowhound2341/grok2api",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "release_count": 0
+    }
+  ]
+}
