@@ -8,7 +8,6 @@
     "following": 4,
     "html_url": "https://github.com/Chowhound2341",
     "login": "Chowhound2341",
-    "name": "Wei Siqi",
     "public_repos": 2
   },
   "repositories": [
@@ -50,5 +49,6 @@
       "default_branch": "main",
       "release_count": 0
     }
-  ]
+  ],
+  "display_name": "whisky"
 }

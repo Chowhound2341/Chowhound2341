@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Chowhound2341 · Wei Siqi. Mail services and API tooling. Two featured public projects, two primary languages, zero project stars and four followers. Snapshot: 2026-11-26." src="assets/hero-light.svg" width="846">
+  <img alt="Chowhound2341 · whisky. Mail services and API tooling. Two featured public projects, two primary languages, zero project stars and four followers. Snapshot: 2026-11-26." src="assets/hero-light.svg" width="846">
 </picture>
 
 <p>
@@ -35,7 +35,7 @@
 </a>
 </p>
 
-Hi, I’m **Wei Siqi** (`@Chowhound2341`). Here is a selection of the mail services and API tooling in my public repositories.
+Hi, I’m **whisky** (`@Chowhound2341`). Here is a selection of the mail services and API tooling in my public repositories.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">

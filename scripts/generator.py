@@ -413,6 +413,7 @@ THEMES['dark'].update(hero_weave_bg='#30232F',hero_weave_fg='#553348',accent='#E
 THEMES['dark']['text_muted']='#A1A5B6'
 DATA=json.loads((ROOT/'docs/profile-data.json').read_text(encoding='utf-8'))
 HANDLE=DATA['account']['login']
+DISPLAY_NAME=DATA['display_name']
 
 # Hand-traced from the user's actual avatar: pink long hair, grey-blue eyes,
 # pale face, white shirt. The 28x28 grid contains no external raster resources.
@@ -489,7 +490,7 @@ def build_hero(mode):
     terminal='$ explore --mail --workers'
     # Consolas advances exactly 6.6px at 12px. Runtime preview verifies the gap.
     cursor_x=24+len(terminal)*6.6+5
-    return svg_start(846,294,f'{HANDLE} / Wei Siqi — mail services and API tooling')+f'''
+    return svg_start(846,294,f'{HANDLE} / {DISPLAY_NAME} — mail services and API tooling')+f'''
 <style>
 @keyframes openEyes {{0%,92%,96%,100%{{opacity:1}}93%,95%{{opacity:0}}}}
 @keyframes closedEyes {{0%,92%,96%,100%{{opacity:0}}93%,95%{{opacity:1}}}}
@@ -505,7 +506,7 @@ def build_hero(mode):
 <rect x="612" y="8.5" width="211" height="20" fill="{t['surface']}" stroke="{t['border']}"/>
 <text x="717.5" y="22" text-anchor="middle" font-family='{FONT_MONO}' font-size="10" fill="{t['text_sub']}">github.com / Chowhound2341</text>
 {weave_svg('plus',589,37,256,193,t['hero_weave_bg'],t['hero_weave_fg'])}
-<text x="24" y="75" font-family='{FONT_SANS}' font-size="17" font-weight="700" fill="{t['text']}">Wei Siqi</text>
+<text x="24" y="75" font-family='{FONT_SANS}' font-size="17" font-weight="700" fill="{t['text']}">{escape(DISPLAY_NAME)}</text>
 <text x="568" y="74" text-anchor="end" font-family='{FONT_MONO}' font-size="10.5" fill="{t['text_muted']}">(open source / selected work)</text>
 <path d="{word}" shape-rendering="crispEdges" fill="{t['text']}"/>
 <text x="24" y="187" font-family='{FONT_SANS}' font-size="14" fill="{t['text_sub']}">Mail services &amp; API tooling, built around Cloudflare.</text>

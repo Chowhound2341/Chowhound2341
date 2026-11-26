@@ -1,6 +1,6 @@
 # Profile sources and regeneration
 
-Verified snapshot: **2026-11-26**. GitHub account: `Chowhound2341`, display name: `Wei Siqi`. The profile API has no biography or homepage, so the introductory copy describes the visible repositories rather than inventing a job title, employer or expertise claim.
+Verified snapshot: **2026-11-26**. GitHub account: `Chowhound2341`, profile alias: `whisky` (chosen by the owner; separate from GitHub account metadata). The profile API has no biography or homepage, so the introductory copy describes the visible repositories rather than inventing a job title, employer or expertise claim.
 
 ## Selection and attribution
 
@@ -22,7 +22,7 @@ API metadata and counters: [profile-data.json](profile-data.json). The hero show
 
 ## Website and link checks
 
-Both GitHub `homepage` fields are empty. The mailfree README points to an upstream demonstration at `https://mailexhibit.dinging.top/`; the HTTPS check failed during the TLS handshake (unexpected EOF), and it is not identified as Wei Siqi's site, so it is excluded from the profile. Repository/source links replace website buttons. All nine links actually included in the profile returned HTTP 200 before publication. The exact results are in [link-checks.json](link-checks.json).
+Both GitHub `homepage` fields are empty. The mailfree README points to an upstream demonstration at `https://mailexhibit.dinging.top/`; the HTTPS check failed during the TLS handshake (unexpected EOF), and it is not identified as whisky's site, so it is excluded from the profile. Repository/source links replace website buttons. All nine links actually included in the profile returned HTTP 200 before publication. The exact results are in [link-checks.json](link-checks.json).
 
 ## Visual system
 
